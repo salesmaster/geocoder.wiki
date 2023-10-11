@@ -16,3 +16,14 @@ git checkout -b get_address_1.8.2-smXXX
 git rebase v1.8.2
 git push --set-upstream origin get_address_1.8.2-smXXX
 ```
+
+If you have already got a local repo that needs updating to know about a new release made upstream
+
+```
+git merge upstream/master
+git fetch upstream --tags
+git checkout get_address_1.8.1-sm950
+git checkout -b get_address_1.8.2-smXXX
+git rebase v1.8.2
+git push --set-upstream origin get_address_1.8.2-smXXX
+```
