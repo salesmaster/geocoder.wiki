@@ -4,28 +4,24 @@ This is a fork of [alexreisner/geocoder](https://github.com/alexreisner/geocoder
 
 The `master` branch here tracks the upstream repository. sm-web customisations live in a branch named after the upstream release and the Jira ticket, e.g get_address_1.8.2-sma1970 and get_address_1.8.4-msma3589
 
-When a new version of geocoder is released the following steps can be used to prepare a new customised branch.
+To get setup initially
 
 ```
 git clone git@github.com:salesmaster/geocoder.git
 cd geocoder
 git remote add upstream https://github.com/alexreisner/geocoder.git
 git fetch --all
-git checkout get_address_1.8.1-sm950
-git checkout -b get_address_1.8.2-msmaXXX
-git rebase v1.8.2
-git push --set-upstream origin get_address_1.8.2-msmaXXX
 ```
 
-If you have already got a local repo that needs updating to know about a new release made upstream
+When a new version of geocoder is released the following steps can be used to prepare a new customised branch. The steps below demonstrate the branch names used when upgrading from v1.8.4 to v1.8.5. Next time 1.8.5 will be the branch to checkout and whatever the new version is will be used in the new branch name.
 
 ```
 git merge upstream/master
 git fetch upstream --tags
-git checkout get_address_1.8.1-sm950
-git checkout -b get_address_1.8.2-smXXX
-git rebase v1.8.2
-git push --set-upstream origin get_address_1.8.2-smXXX
+git checkout get_address_1.8.4-msma3589
+git checkout -b get_address_1.8.5_msma3630
+git rebase v1.8.5
+git push --set-upstream origin get_address_1.8.5_msma3630
 ```
 
 ## NOTES to reflect on.
